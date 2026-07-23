@@ -10,28 +10,6 @@ and revokes the mint authority so the supply is fixed.
 > created **without** an automated liquidity pool. You can still add liquidity later manually
 > using Raydium, Pump.fun, or Jupiter (see [Adding Liquidity Manually](#adding-liquidity-manually)).
 
----
-
-## 📋 Table of Contents
-
-- [Features](#features)
-- [Requirements](#requirements)
-- [Project Structure](#project-structure)
-- [Step 1 — Install Dependencies](#step-1--install-dependencies)
-- [Step 2 — Configure Environment (.env)](#step-2--configure-environment-env)
-- [Step 3 — Test Your Configuration](#step-3--test-your-configuration)
-- [Step 4 — Run the App](#step-4--run-the-app)
-- [Step 5 — Create a Token (UI Walkthrough)](#step-5--create-a-token-ui-walkthrough)
-- [Step 6 — Verify Your Token](#step-6--verify-your-token)
-- [Adding Liquidity Manually](#adding-liquidity-manually)
-- [Available Scripts](#available-scripts)
-- [Troubleshooting](#troubleshooting)
-- [Costs](#costs)
-- [Network Switching (Devnet / Mainnet)](#network-switching-devnet--mainnet)
-- [Useful Links](#useful-links)
-
----
-
 ## ✨ Features
 
 - Create a Solana SPL token with a custom name, symbol, decimals, and supply.
@@ -381,3 +359,16 @@ npm run switch:mainnet
 ## 📄 License
 
 MIT
+
+---
+
+## Support the Project
+
+If you find this project useful, consider supporting its development:
+
+| Network | Address |
+|---------|---------|
+| TON | `UQBW_LoEhcYPIzZL_dzp-OMsqI5uAwv8p6dXy8wzzkPU-CQQ` |
+| BNB / USDT (BEP-20) | `0x951acaf8d4b61a000d3b5c697abcabf52973d0cf` |
+| TRX | `TL4Kej6DjJmT9gQ5ghmQcvsEUHPdnNNPyj` |
+| SOL | `45kAfGyh13bcyYTdbNLkVfBGtMgq4WMijLgdBK9G9ugN` |
